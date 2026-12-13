@@ -1,0 +1,114 @@
+{
+  "data": {
+    "transactions": 283726,
+    "frauds": 473,
+    "fraud_rate": 0.00167,
+    "hours_covered": 48.0,
+    "total_amount": 25102002.0,
+    "fraud_amount": 58591.0,
+    "median_amount_genuine": 22.0,
+    "median_amount_fraud": 9.82
+  },
+  "split": {
+    "train": {
+      "transactions": 170235,
+      "frauds": 342,
+      "fraud_amount": 38632.63
+    },
+    "validation": {
+      "transactions": 56745,
+      "frauds": 57,
+      "fraud_amount": 12231.09
+    },
+    "test": {
+      "transactions": 56746,
+      "frauds": 74,
+      "fraud_amount": 7727.67
+    }
+  },
+  "never_flag_accuracy_test": 0.9987,
+  "trees_used": 578,
+  "ranking_test": {
+    "logistic_regression": {
+      "pr_auc": 0.746,
+      "roc_auc": 0.9832
+    },
+    "xgboost": {
+      "pr_auc": 0.7954,
+      "roc_auc": 0.9742
+    }
+  },
+  "ranking_train": {
+    "xgboost": {
+      "pr_auc": 1.0,
+      "roc_auc": 1.0
+    }
+  },
+  "top_alerts_test": {
+    "logistic_regression": {
+      "alerts_reviewed": 57,
+      "frauds_found": 51,
+      "precision": 0.8947,
+      "recall": 0.6892
+    },
+    "xgboost": {
+      "alerts_reviewed": 57,
+      "frauds_found": 55,
+      "precision": 0.9649,
+      "recall": 0.7432
+    }
+  },
+  "genuine_per_fraud_in_training": 497.0,
+  "chosen_threshold": 0.4,
+  "test_at_chosen_threshold": {
+    "threshold": 0.4,
+    "alerts": 63,
+    "alert_rate": 0.00111,
+    "frauds_caught": 56,
+    "frauds_missed": 18,
+    "false_alarms": 7,
+    "recall": 0.7568,
+    "precision": 0.8889,
+    "fraud_amount_caught": 5089.4,
+    "fraud_amount_missed": 2638.27,
+    "cost": 3187.27,
+    "transactions": 56746,
+    "false_alarms_per_fraud_caught": 0.12,
+    "share_of_fraud_amount_caught": 0.6586,
+    "recall_95_interval": [
+      0.648,
+      0.84
+    ]
+  },
+  "test_at_default_0.5": {
+    "threshold": 0.5,
+    "alerts": 62,
+    "alert_rate": 0.00109,
+    "frauds_caught": 56,
+    "frauds_missed": 18,
+    "false_alarms": 6,
+    "recall": 0.7568,
+    "precision": 0.9032,
+    "fraud_amount_caught": 5089.4,
+    "fraud_amount_missed": 2638.27,
+    "cost": 3184.27
+  },
+  "logistic_test_at_0.5": {
+    "threshold": 0.5,
+    "alerts": 2680,
+    "alert_rate": 0.04723,
+    "frauds_caught": 67,
+    "frauds_missed": 7,
+    "false_alarms": 2613,
+    "recall": 0.9054,
+    "precision": 0.025,
+    "fraud_amount_caught": 5744.32,
+    "fraud_amount_missed": 1983.35,
+    "cost": 10163.35
+  },
+  "cost_test": {
+    "no_model": 9207.67,
+    "review_everything": 170238.0,
+    "model": 3187.27
+  }
+}

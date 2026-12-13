@@ -1,0 +1,4 @@
+approach,pr_auc,roc_auc,test_pr_auc,test_roc_auc
+no adjustment,0.7781,0.9828,0.7954,0.9742
+class weights,0.7713,0.9781,0.7796,0.986
+undersampling (20 genuine per fraud),0.7704,0.9798,0.7738,0.9846

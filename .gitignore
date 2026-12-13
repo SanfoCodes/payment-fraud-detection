@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+# The raw data (about 100 MB) is downloaded by the pipeline on first run
+data/raw/
